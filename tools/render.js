@@ -4,12 +4,12 @@ const path = require('path'), fs = require('fs');
 (async () => {
   const root = path.resolve(__dirname, '..');
   const ids = process.argv.slice(2).length ? process.argv.slice(2)
-    : fs.readdirSync(path.join(root, 'pages')).filter(f => /^\d+\.html$/.test(f)).map(f => f.slice(0, 2)).sort();
-  fs.mkdirSync(path.join(root, 'out'), { recursive: true });
+    : fs.readdirSync(path.join(root, process.env.PAGES || 'pages')).filter(f => /^\d+\.html$/.test(f)).map(f => f.slice(0, 2)).sort();
+  fs.mkdirSync(path.join(root, process.env.OUT || 'out'), { recursive: true });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 1 });
   for (const id of ids) {
-    await p.goto('file://' + path.join(root, 'pages', id + '.html'), { waitUntil: 'networkidle' });
+    await p.goto('file://' + path.join(root, process.env.PAGES || 'pages', id + '.html'), { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
     const r = await p.evaluate(() => {
       const pg = document.querySelector('.page'), pr = pg.getBoundingClientRect();
@@ -25,7 +25,7 @@ const path = require('path'), fs = require('fs');
       const last = Math.max(...[...pg.children].map(c => c.getBoundingClientRect().bottom));
       return { bad: bad.slice(0, 8), contentBottom: Math.round(last), fonts: [...document.fonts].filter(f => f.status === 'loaded').length };
     });
-    await p.screenshot({ path: path.join(root, 'out', id + '.png') });
+    await p.screenshot({ path: path.join(root, process.env.OUT || 'out', id + '.png') });
     console.log(id, JSON.stringify(r));
   }
   await b.close();

@@ -3,13 +3,13 @@ const { chromium } = require('playwright');
 const path = require('path'), fs = require('fs');
 (async () => {
   const root = path.resolve(__dirname, '..');
-  const ids = fs.readdirSync(path.join(root, 'pages')).filter(f => /^\d+\.html$/.test(f)).map(f => f.slice(0, 2)).sort();
+  const ids = fs.readdirSync(path.join(root, process.env.PAGES || 'pages')).filter(f => /^\d+\.html$/.test(f)).map(f => f.slice(0, 2)).sort();
   const b = await chromium.launch();
   const p = await b.newPage();
   for (const id of ids) {
-    await p.goto('file://' + path.join(root, 'pages', id + '.html'), { waitUntil: 'networkidle' });
+    await p.goto('file://' + path.join(root, process.env.PAGES || 'pages', id + '.html'), { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
-    await p.pdf({ path: path.join(root, 'out', `page-${id}.pdf`), format: 'A4', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 }, preferCSSPageSize: true });
+    await p.pdf({ path: path.join(root, process.env.OUT || 'out', `page-${id}.pdf`), format: 'A4', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 }, preferCSSPageSize: true });
     console.log('pdf', id);
   }
   await b.close();
