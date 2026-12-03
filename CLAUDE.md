@@ -24,5 +24,7 @@
 제목 Black Han Sans, 숫자·영문 Orbitron, 본문 Noto Sans KR(모두 Canva 제공 서체). 쪽 794×1123px, 안쪽 여백 48~56px.
 
 ## 폴더
-- `pages/`: J13 리뷰, `j14/`: J14 리뷰(공용 테마 `pages/base.css`)
+- `pages/`: J13 리뷰, `j14/`: J14 리뷰, `j23/`: J23 선행 경기(아틀레티코전) 리뷰. 공용 테마 `pages/base.css`
+- 목차: 표지 / 경기 요약 / 게임모델 / 시퀀스별 전술 해제(단계 번호 피치 그래픽 위주) / 선수별 역할과 주요 기능(평점 포함) / 상대 팀 평가(결과에 따라 제목 변경) / 시사점과 다음 경기 과제 / 출처
+- 평점 출처: 스페인 현지 매체(Yahoo Noticias) 우선, 없으면 GOAL. 표·지표 숫자는 Orbitron 대신 Noto Sans KR(7 판독성)
 - 렌더링 점검: `PAGES=j14 OUT=out/j14 node tools/render.js`, PDF: `PAGES=j14 OUT=out/j14 node tools/pdf.js`
