@@ -21,7 +21,7 @@
 ## 디자인 토큰 (사이버펑크 테마, `pages/base.css`)
 바탕 #0A0D1C(옅은 시안 격자) / 패널 #121833 / 선 #2A3358 / 글자 #E8EDF7 / 보조 #8B94B2
 바르사·구조선 시안 #2BE4FF / 득점·강조 마젠타 #FF2E63 / 상대 팀 노랑 #FFD60A
-제목 Black Han Sans, 숫자·영문 Orbitron, 본문 Noto Sans KR(모두 Canva 제공 서체). 쪽 794×1123px, 안쪽 여백 48~56px.
+제목 Black Han Sans, 숫자·영문 Orbitron, 본문 Noto Sans KR. 쪽 794×1123px, 안쪽 여백 48~56px.
 
 ## 폴더
 - `pages/`: J13 리뷰, `j14/`: J14 리뷰, `j23/`: J23 선행 경기(아틀레티코전) 리뷰, `j15/`: J15 리뷰(셀타전), `j16/`: J16 리뷰(말라가전). 공용 테마 `pages/base.css`

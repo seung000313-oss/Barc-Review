@@ -31,12 +31,11 @@
 | S2 | `S2_원고와시안.md` | `{DIR}/manuscript.md`, 1~2쪽 시안 | 필수(시안 방향) |
 | S3 | `S3_전체제작.md` | `{DIR}/01~NN.html` | - |
 | S4 | `S4_점검.md` | 점검표 결과, 수정 반영 | - |
-| S5 | `S5_출력.md` | PDF, Canva 링크, 커밋·푸시 | - |
+| S5 | `S5_출력.md` | PDF, 커밋·푸시 | - |
 
 ## 미리 갖출 것
 - **Claude Code 환경 네트워크**: 'Baseball' 환경에 아래 호스트가 허용돼 있어야 한다. 새 매체가 필요하면 그때 추가를 요청한다.
-  `www.laliga.com, www.canva.com, fonts.googleapis.com, fonts.gstatic.com, es-us.noticias.yahoo.com, sports.yahoo.com, www.goal.com, goal.com, www.cope.es, socblaugrana.com, daiguallapelota.com, www.riazor.org, espndeportes.espn.com, okdiario.com, vavel.com, www.fcbarcelona.com, www.barcablaugranes.com`
-- **Canva 커넥터**: claude.ai 설정에서 연결. 없으면 PDF만 만들고 그 사실을 보고한다.
+  `www.laliga.com, fonts.googleapis.com, fonts.gstatic.com, es-us.noticias.yahoo.com, sports.yahoo.com, www.goal.com, goal.com, www.cope.es, socblaugrana.com, daiguallapelota.com, www.riazor.org, espndeportes.espn.com, okdiario.com, vavel.com, www.fcbarcelona.com, www.barcablaugranes.com`
 - **im-not-ai 스킬**: 세션에 없으면 S4에서 설치한다(방법은 S4에 있다).
 - **문체·디자인 규칙**: 저장소 루트 `CLAUDE.md`의 표준 문체와 디자인 토큰.
 
@@ -57,4 +56,4 @@ Prompt/         이 폴더
 - Yahoo Noticias에 평점이 없으면 GOAL, GOAL도 없으면 Barca Universal 순서로 쓰고 출처 쪽에 밝힌다.
 - 허용 목록 밖 매체는 세션에 Firecrawl이 연결돼 있으면 `firecrawl_scrape`로 읽는다.
 - 보도끼리 사실이 엇갈리면 공식 기록(LaLiga)을 따르고, 엇갈린 내용은 본문이나 출처 쪽에 밝힌다. 공식 기록과 다른 선발 명단을 낸 기사는 쓰지 않는다.
-- Canva `create-design`은 PDF를 그대로 가져오는 것이 아니라 새로 생성한다. 기준본은 로컬 PDF이고, 생성에 7~10분 걸린다.
+- Canva는 쓰지 않는다(사용자 결정, 2026. 12. 13.). 결과물은 로컬 PDF 하나다.

@@ -1,6 +1,6 @@
 ---
 name: barca-review
-description: 바르셀로나 LaLiga 라운드 경기 리뷰를 A4 세로 PDF(사이버펑크 테마, 9~11쪽)로 만든다. 자료 수집, 원고와 시안, 전체 제작, 점검, PDF·Canva 출력까지 Prompt/ 폴더의 S1~S5를 순서대로 따른다. "/barca-review 15", "15라운드 리뷰 만들어 줘", "다음 라운드 리뷰", "J15 리뷰"처럼 라운드 리뷰 제작을 요청할 때 쓴다. 특정 단계만은 "/barca-review 15 S4"처럼 부른다.
+description: 바르셀로나 LaLiga 라운드 경기 리뷰를 A4 세로 PDF(사이버펑크 테마, 9~11쪽)로 만든다. 자료 수집, 원고와 시안, 전체 제작, 점검, PDF 출력까지 Prompt/ 폴더의 S1~S5를 순서대로 따른다. "/barca-review 15", "15라운드 리뷰 만들어 줘", "다음 라운드 리뷰", "J15 리뷰"처럼 라운드 리뷰 제작을 요청할 때 쓴다. 특정 단계만은 "/barca-review 15 S4"처럼 부른다.
 ---
 
 # barca-review
