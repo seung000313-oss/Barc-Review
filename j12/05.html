@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J12 리뷰 시퀀스</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>05</b>시퀀스별 전술 해제</span><span>아틀레티코 1-2 바르셀로나</span></div>
+  <h3 class="s" style="margin-top: 4px"><small>시퀀스 3 · 46~66분</small>하프타임 교체와 역전골</h3>
+  <ul class="ul">
+    <li>더 용이 파리냐스 대신 오른쪽 풀백으로 들어갔고, 바르사는 높은 압박으로 템포를 쥐었다.</li>
+    <li>60분 크리스텐센이 9월 19일 이후 처음 출전했고 헤라르드 마르틴이 왼쪽 풀백으로 옮겼다.</li>
+  </ul>
+  <figure class="fig">
+    <figcaption>그래픽 2 · 66분 1-2: 야말의 침투 패스, 페르민의 원터치 마무리</figcaption>
+    <div style="display: flex; gap: 18px; align-items: flex-start">
+      <svg viewBox="440 110 304 290" width="360" height="343" style="flex: none" role="img" aria-label="66분 1-2: 야말의 침투 패스, 페르민의 원터치 마무리">
+        <defs><marker id="anc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2BE4FF"/></marker><marker id="asc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2BE4FF"/></marker><marker id="anm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF2E63"/></marker><marker id="asm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF2E63"/></marker><marker id="any" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFD60A"/></marker><marker id="asy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFD60A"/></marker><marker id="ang" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B94B2"/></marker><marker id="asg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B94B2"/></marker></defs>
+        <g fill="none" stroke="#3A4670" stroke-width="1.5">
+        <rect x="24" y="64" width="712" height="380"/>
+        <line x1="380" y1="64" x2="380" y2="444"/>
+        <circle cx="380" cy="254" r="48"/>
+        <rect x="624" y="141" width="112" height="226"/>
+        <rect x="698" y="211" width="38" height="86"/>
+        <circle cx="661" cy="254" r="2" fill="#3A4670"/>
+        </g>
+        <line x1="736" y1="230" x2="736" y2="278" stroke="#E8EDF7" stroke-width="4"/>
+        <line x1="532" y1="224" x2="626" y2="250" stroke="#2BE4FF" fill="none" stroke-width="2.5" marker-end="url(#anc)"/>
+        <line x1="650" y1="262" x2="732" y2="254" stroke="#FF2E63" fill="none" stroke-width="4.5" marker-end="url(#asm)"/>
+        <g font-size="13" text-anchor="middle" fill="#E8EDF7">
+        <circle cx="520" cy="220" r="11" fill="#2BE4FF"/>
+        <text x="520" y="248" text-anchor="middle">야말</text>
+        <circle cx="640" cy="262" r="11" fill="#FF2E63"/>
+        <text x="640" y="290" text-anchor="middle" fill="#FF2E63" font-weight="700">페르민</text>
+        <circle cx="726" cy="254" r="10" fill="#0A0D1C" stroke="#FFD60A" stroke-width="3"/>
+        <text x="712" y="228" text-anchor="middle">오블락</text>
+        </g>
+        <text x="578" y="214" font-size="15" font-weight="700" fill="#FF2E63" text-anchor="middle">①</text>
+        <text x="690" y="240" font-size="15" font-weight="700" fill="#FF2E63" text-anchor="middle">②</text>
+        </svg>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 4px">
+        <ol class="ol" style="font-size: 13px; line-height: 1.5"><li><span>①</span><span>야말이 수비 사이로 침투 패스를 넣음</span></li><li><span>②</span><span>타이밍 맞춰 박스로 들어간 페르민이 원터치로 방향을 틀어 1-2</span></li></ol>
+        <div style="display: grid; grid-template-columns: 34px 1fr; row-gap: 6px; column-gap: 8px; font-size: 12px; color: var(--sub); align-items: center">
+          <svg width="34" height="8"><line x1="0" y1="4" x2="34" y2="4" stroke="#2BE4FF" stroke-width="2"/></svg><span>패스</span>
+          <svg width="34" height="8"><line x1="1" y1="4" x2="34" y2="4" stroke="#FF2E63" stroke-width="2.5" stroke-dasharray="1 5" stroke-linecap="round"/></svg><span>드리블·침투</span>
+          <svg width="34" height="8"><line x1="0" y1="4" x2="34" y2="4" stroke="#FF2E63" stroke-width="4.5"/></svg><span>슈팅</span>
+        </div>
+        <p class="b" style="font-size: 13px; line-height: 1.55">페르민은 이날 리그 100번째 경기를 치렀다(FC Barcelona, 2026).</p>
+        <p class="n">위치는 보도를 바탕으로 한 개략도다.</p>
+      </div>
+    </div>
+  </figure>
+  <h3 class="s" style="margin-top: 4px"><small>시퀀스 4 · 67~90+분</small>공을 지키며 마무리</h3>
+  <ul class="ul">
+    <li>74분 에릭 가르시아와 가비가 들어왔다. 가비는 막판 공을 뺏겨 역습을 한 번 허용했다(SI, 2026).</li>
+    <li>83분 고든의 크로스를 야말이 아깝게 놓쳤다. 추가 시간 4분도 바르사가 공을 쥐고 마무리했다.</li>
+  </ul>
+  <div class="jv">
+    <span>자비스 해석</span>
+    <span>공격 삼각편대가 막힌 날 2선의 페르민이 해결했다. 득점원이 여러 줄에 퍼져 있다는 것이 강팀 원정에서 빛을 봤다.</span>
+  </div>
+</div>
+</body>
+</html>

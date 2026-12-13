@@ -24,9 +24,10 @@
 제목 Black Han Sans, 숫자·영문 Orbitron, 본문 Noto Sans KR. 쪽 794×1123px, 안쪽 여백 48~56px.
 
 ## 폴더
-- `pages/`: J13 리뷰, `j14/`: J14 리뷰, `j23/`: J23 선행 경기(아틀레티코전) 리뷰, `j15/`: J15 리뷰(셀타전), `j16/`: J16 리뷰(말라가전). 공용 테마 `pages/base.css`
+- `j1/`~`j13/`: J1~J13 리뷰(데이터 생성 방식, `build.py`→`data.json`→쪽 HTML), `pages/`: 첫 J13 리뷰(옛 형식, 공용 테마 보관), `j14/`: J14 리뷰, `j23/`: J23 선행 경기(아틀레티코전) 리뷰, `j15/`: J15 리뷰(셀타전), `j16/`: J16 리뷰(말라가전). 공용 테마 `pages/base.css`
 - 목차: 표지 / 경기 요약 / 게임모델 / 시퀀스별 전술 해제(단계 번호 피치 그래픽 위주) / 선수별 역할과 주요 기능(평점 포함) / 상대 팀 평가(결과에 따라 제목 변경) / 시사점과 다음 경기 과제 / 출처
-- 평점 출처: 스페인 현지 매체(Yahoo Noticias) 우선, 없으면 GOAL. 표·지표 숫자는 Orbitron 대신 Noto Sans KR(7 판독성)
+- 평점 출처: 스페인 현지 매체(Yahoo Noticias) 우선, 없으면 GOAL, 그다음 SI(FotMob 집계). 표·지표 숫자는 Orbitron 대신 Noto Sans KR(7 판독성)
 - 라운드 리뷰 제작: Claude Code에서 `/barca-review <라운드>`(스킬 `.claude/skills/barca-review`), 단계별 프롬프트는 `Prompt/` 폴더
-- 도구: `tools/build.sh <폴더> [쪽]`(렌더 점검·PDF 합본), `tools/laliga.py`(공식 기록 추출), `tools/article.py`(기사 본문), `tools/bodytext.js`(im-not-ai 점검용 본문)
+- 도구: `tools/gen.py <폴더>`(`data.json`으로 쪽 HTML 생성), `tools/patterns.py`(포메이션·골 장면 그래픽 함수), `tools/build.sh <폴더> [쪽]`(렌더 점검·PDF 합본), `tools/laliga.py`(공식 기록 추출), `tools/article.py`(기사 본문), `tools/bodytext.js`(im-not-ai 점검용 본문)
 - 렌더링 점검: `PAGES=j14 OUT=out/j14 node tools/render.js`, PDF: `PAGES=j14 OUT=out/j14 node tools/pdf.js`
+- 표지 오른쪽 위에 J 표기 설명(J는 Jornada의 머리글자)을 넣는다. `gen.py`는 자동으로 넣는다.

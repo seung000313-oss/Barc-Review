@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J13 리뷰 상대 팀 평가</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>07</b>상대 팀 평가</span><span>바르셀로나 3-2 비야레알</span></div>
+  <h2 class="t">비야레알의 플랜과 한계</h2>
+  <p class="b" style="max-width: 650px">이니고 페레스의 계획은 초반 압박으로 리드를 잡은 뒤 내려앉아 역습하는 것이었다. 45분까지는 계획이 그대로 들어맞았다.</p>
+  <dl class="dl" style="font-size: 13px; line-height: 1.6">
+    <dt>압박 설계</dt><dd>4-4-1-1에서 모레이로가 페드리를 전담하고 나머지는 바르사 1선의 패스 길을 닫았다.</dd>
+    <dt>전환 경로</dt><dd>공을 뺏으면 곧바로 전진 패스를 넣어 오루와세이의 속도를 바르사 라인 뒤에 풀어놓았다.</dd>
+    <dt>대가</dt><dd>전반에만 경고 2장이 나왔고 후반 초반 수비수 둘이 잇달아 경고를 받았다. 90+3분 파우 나바로가 퇴장당했다.</dd>
+    <dt>교체</dt><dd>65분 카르도나·마시아, 76분 페페·아요스, 86분 모우리뇨를 넣었지만 바르사의 점유를 깨지 못했다.</dd>
+  </dl>
+
+  <div class="g12" style="margin-top: 6px">
+    <div style="grid-column: span 6; display: flex; flex-direction: column; gap: 8px">
+      <h3 class="s" style="margin: 0">숫자로 본 비야레알</h3>
+      <table class="tb">
+        <thead><tr><th>항목</th><th style="text-align: right">비야레알</th><th style="text-align: right">바르사</th></tr></thead>
+        <tbody>
+          <tr><td>점유율</td><td style="text-align: right">30.3%</td><td style="text-align: right">69.7%</td></tr>
+          <tr><td>패스 성공률</td><td style="text-align: right">71.8%</td><td style="text-align: right">89.0%</td></tr>
+          <tr><td>파울</td><td style="text-align: right">19</td><td style="text-align: right">11</td></tr>
+          <tr><td>경고·퇴장</td><td style="text-align: right">4·1</td><td style="text-align: right">2·1</td></tr>
+        </tbody>
+      </table>
+      <p class="n">패스 성공률은 LaLiga 공식 기록으로 계산했다. 플릭 감독의 경고는 제외했다.</p>
+    </div>
+    <div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 8px">
+      <h3 class="s" style="margin: 0">결정력</h3>
+      <table class="tb">
+        <thead><tr><th>구분</th><th style="text-align: right">비야레알</th><th style="text-align: right">바르사</th></tr></thead>
+        <tbody>
+          <tr><td>슈팅</td><td style="text-align: right">4</td><td style="text-align: right">30</td></tr>
+          <tr><td>유효 슈팅</td><td style="text-align: right">2</td><td style="text-align: right">9</td></tr>
+          <tr><td>득점</td><td style="text-align: right">2</td><td style="text-align: right">3</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="jv">
+    <span>자비스 해석</span>
+    <span>전반 내내 높은 강도를 유지한 팀은 후반에 라인 간격이 벌어진다. 다음 상대들이 얻을 교훈은 압박은 통하지만 90분은 버티기 어렵다는 것일 수 있다.</span>
+  </div>
+</div>
+</body>
+</html>

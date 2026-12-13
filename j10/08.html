@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J10 리뷰 시사점</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>08</b>시사점과 다음 경기 과제</span><span>바르셀로나 1-2 레알 마드리드</span></div>
+  <h2 class="t">시사점과 다음 경기 과제</h2>
+  <p class="b" style="max-width: 650px">개막 9연승이 멈췄다. 바르사는 여전히 선두지만 아틀레티코와 2점, 레알 마드리드와 3점 차다(FC Barcelona, 2026).</p>
+  <ol class="ol" style="font-size: 13px; line-height: 1.65; gap: 9px">
+    <li><span>1</span><span>오른쪽 풀백 공백. 에릭 가르시아와 쿤데가 빠진 데 이어 에스파르트마저 부상으로 나갔다.</span></li>
+    <li><span>2</span><span>역습 대응. 동점 뒤 라인을 올렸다가 역습 한 번에 무너졌다.</span></li>
+    <li><span>3</span><span>점유와 기회의 괴리. 점유율 62.2%에도 xG에서 뒤졌다(SI, 2026).</span></li>
+    <li><span>4</span><span>하피냐는 골을 넣었지만 아직 몸을 끌어올리는 중이다.</span></li>
+    <li><span>5</span><span>더 용이 시즌 첫 출전을 했다. 중원 선택지가 하나 늘었다.</span></li>
+  </ol>
+
+  <div class="jv" style="margin-top: 6px">
+    <span>자비스 해석</span>
+    <span>같은 방식으로 맞서는 팀이 늘어날 수 있다. 수비 블록을 상대로 큰 기회를 만드는 방법과 역습 대비가 다음 과제다.</span>
+  </div>
+
+  <h3 class="s" style="margin: 8px 0 0">최근 세 경기 비교</h3>
+  <table class="tb">
+    <thead><tr><th style="width: 80px">경기</th><th style="width: 132px">결과</th><th style="width: 70px">점유율</th><th style="width: 60px">슈팅</th><th>실점 장면</th><th style="width: 118px">최고 평점</th></tr></thead>
+    <tbody>
+      <tr><td>J8</td><td>게타페전 3-0 승</td><td>82.7%</td><td>23</td><td>무실점</td><td>쿤데 8.8</td></tr>
+      <tr><td>J9</td><td>베티스전 5-2 승</td><td>69.3%</td><td>18</td><td>27분 코너킥 헤더, 53분 침투</td><td>야말 8.9</td></tr>
+      <tr><td>J10</td><td>레알 마드리드전 1-2 패</td><td>62.2%</td><td>18</td><td>41분 굴절, 87분 역습</td><td>고든 7.9</td></tr>
+    </tbody>
+  </table>
+  <p class="n">평점은 SI 기준이다.</p>
+
+  <div class="g12" style="margin-top: 10px">
+    <div style="grid-column: 6 / span 7; border-top: 1.5px solid var(--cy); padding-top: 10px; display: grid; grid-template-columns: 64px 1fr; row-gap: 6px; font-size: 13px; line-height: 1.5">
+      <span style="color: var(--sub)">다음 경기</span><span style="font-weight: 700">바르셀로나 대 알라베스(11라운드)</span>
+      <span style="color: var(--sub)">일시</span><span>2026. 10. 31.(토), 홈</span>
+      <span style="color: var(--sub)">장소</span><span>스포티파이 캄프 노우</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

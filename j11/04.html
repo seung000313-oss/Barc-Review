@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J11 리뷰 시퀀스</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>04</b>시퀀스별 전술 해제</span><span>바르셀로나 6-1 알라베스</span></div>
+  <h2 class="t">시퀀스별 전술 해제</h2>
+  <p class="b" style="max-width: 650px">바르사는 전반 유효 슈팅 5개로 네 골을 넣었다(SI, 2026). 후반에는 주전을 쉬게 하면서도 압박을 늦추지 않았고 두 골을 더했다.</p>
+  <h3 class="s" style="margin-top: 4px"><small>시퀀스 1 · 0~23분</small>패스 15개로 만든 선제골</h3>
+  <figure class="fig">
+    <figcaption>그래픽 1 · 8분 1-0: 페드리의 아웃프런트 패스, 페르민의 옆 패스, 하피냐의 마무리</figcaption>
+    <div style="display: flex; gap: 18px; align-items: flex-start">
+      <svg viewBox="440 110 304 290" width="360" height="343" style="flex: none" role="img" aria-label="8분 1-0: 페드리의 아웃프런트 패스, 페르민의 옆 패스, 하피냐의 마무리">
+        <defs><marker id="anc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2BE4FF"/></marker><marker id="asc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2BE4FF"/></marker><marker id="anm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF2E63"/></marker><marker id="asm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF2E63"/></marker><marker id="any" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFD60A"/></marker><marker id="asy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFD60A"/></marker><marker id="ang" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B94B2"/></marker><marker id="asg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B94B2"/></marker></defs>
+        <g fill="none" stroke="#3A4670" stroke-width="1.5">
+        <rect x="24" y="64" width="712" height="380"/>
+        <line x1="380" y1="64" x2="380" y2="444"/>
+        <circle cx="380" cy="254" r="48"/>
+        <rect x="624" y="141" width="112" height="226"/>
+        <rect x="698" y="211" width="38" height="86"/>
+        <circle cx="661" cy="254" r="2" fill="#3A4670"/>
+        </g>
+        <line x1="736" y1="230" x2="736" y2="278" stroke="#E8EDF7" stroke-width="4"/>
+        <line x1="700" y1="186" x2="662" y2="262" stroke="#2BE4FF" fill="none" stroke-width="2.5" marker-end="url(#anc)"/>
+        <line x1="662" y1="264" x2="732" y2="254" stroke="#FF2E63" fill="none" stroke-width="4.5" marker-end="url(#asm)"/>
+        <g font-size="13" text-anchor="middle" fill="#E8EDF7">
+        <circle cx="706" cy="176" r="11" fill="#2BE4FF"/>
+        <text x="706" y="204" text-anchor="middle">페르민</text>
+        <circle cx="650" cy="264" r="11" fill="#FF2E63"/>
+        <text x="650" y="292" text-anchor="middle" fill="#FF2E63" font-weight="700">하피냐</text>
+        <circle cx="726" cy="254" r="10" fill="#0A0D1C" stroke="#FFD60A" stroke-width="3"/>
+        <text x="712" y="228" text-anchor="middle">시베라</text>
+        </g>
+        <text x="696" y="222" font-size="15" font-weight="700" fill="#FF2E63" text-anchor="middle">①</text>
+        <text x="700" y="240" font-size="15" font-weight="700" fill="#FF2E63" text-anchor="middle">②</text>
+        </svg>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 4px">
+        <ol class="ol" style="font-size: 13px; line-height: 1.5"><li><span>①</span><span>페드리가 아웃프런트로 왼쪽의 페르민을 내보냄</span></li><li><span>②</span><span>페르민이 옆으로 내준 공을 하피냐가 밀어 넣어 1-0</span></li></ol>
+        <div style="display: grid; grid-template-columns: 34px 1fr; row-gap: 6px; column-gap: 8px; font-size: 12px; color: var(--sub); align-items: center">
+          <svg width="34" height="8"><line x1="0" y1="4" x2="34" y2="4" stroke="#2BE4FF" stroke-width="2"/></svg><span>패스</span>
+          <svg width="34" height="8"><line x1="1" y1="4" x2="34" y2="4" stroke="#FF2E63" stroke-width="2.5" stroke-dasharray="1 5" stroke-linecap="round"/></svg><span>드리블·침투</span>
+          <svg width="34" height="8"><line x1="0" y1="4" x2="34" y2="4" stroke="#FF2E63" stroke-width="4.5"/></svg><span>슈팅</span>
+        </div>
+        <p class="b" style="font-size: 13px; line-height: 1.55">9명이 패스 15개를 이어 만든 골이다(FC Barcelona, 2026).</p>
+        <p class="n">위치는 보도를 바탕으로 한 개략도다.</p>
+      </div>
+    </div>
+  </figure>
+  <ul class="ul">
+    <li>23분 페르민이 야말의 패스를 받아 좁은 각도에서 먼 쪽 구석에 강하게 꽂았다.</li>
+    <li>알라베스는 크로스바를 한 번 맞혔고, 주안 가르시아가 프로테소니의 슈팅을 막았다.</li>
+  </ul>
+  <h3 class="s" style="margin-top: 4px"><small>시퀀스 2 · 24~45+분</small>전반 막판 두 골</h3>
+  <ul class="ul">
+    <li>41분 페르민이 공을 빼앗아 하피냐에게 넘겼고 하피냐가 두 번째 골을 넣었다.</li>
+    <li>추가 시간 야말이 칸셀루의 패스를 받아 박스 모서리에서 낮고 강하게 차 넣어 4-0을 만들었다.</li>
+  </ul>
+</div>
+</body>
+</html>

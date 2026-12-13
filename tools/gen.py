@@ -329,7 +329,7 @@ def cover(d, no):
     <div style="grid-column: 6 / span 7; border-top: 1.5px solid var(--cy); padding-top: 14px; display: grid; grid-template-columns: 64px 1fr; row-gap: 8px; font-size: 13px; line-height: 1.5">
 {info}    </div>
   </div>
-  <span class="jnote">J는 스페인어 Jornada(라운드)의 머리글자다. J{d["round"]}은 LaLiga {d["round"]}라운드를 뜻한다.</span>
+  <span class="jnote">J는 스페인어 Jornada(라운드)의 머리글자다. J{d["round"]}{"는" if d["round"] % 10 in (2, 4, 5, 9) else "은"} LaLiga {d["round"]}라운드를 뜻한다.</span>
 ''' + TAIL
 
 

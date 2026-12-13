@@ -42,7 +42,8 @@
 ## 폴더 구조
 ```
 pages/          J13 리뷰(테마 원본 base.css 포함)
-j14/, j23/ ...  라운드별 쪽 HTML(01.html~)
+j1/ ~ j13/      build.py → data.json → tools/gen.py로 만든 쪽 HTML(01.html~)
+j14/, j23/ ...  손으로 쓴 쪽 HTML(01.html~)
 j{ROUND}/sources/  받은 기사·기록(커밋하지 않음, .gitignore)
 tools/          render.js(넘침 점검) pdf.js build.sh laliga.py article.py
 Prompt/         이 폴더
@@ -53,7 +54,7 @@ Prompt/         이 폴더
 - ElDesmarque는 자동 요청을 403으로 막는다. 평점은 Yahoo Noticias(스페인어) → GOAL 순서로 찾는다.
 - Orbitron의 숫자 7은 'ᄀ'처럼 보인다. 표·지표 숫자는 Noto Sans KR로 쓰고, Orbitron은 표지 스코어와 쪽 번호에만 쓴다.
 - Orbitron의 0은 빗금 친 상자처럼 보인다. 표지 스코어가 0이면 그 숫자만 Black Han Sans(168px, line-height .8)로 바꾼다(`j16/01.html` 참고).
-- Yahoo Noticias에 평점이 없으면 GOAL, GOAL도 없으면 Barca Universal 순서로 쓰고 출처 쪽에 밝힌다.
+- Yahoo Noticias에 평점이 없으면 GOAL, 그다음 SI(FotMob 집계), 마지막으로 Barca Universal 순서로 쓰고 출처 쪽에 밝힌다.
 - 허용 목록 밖 매체는 세션에 Firecrawl이 연결돼 있으면 `firecrawl_scrape`로 읽는다.
 - 보도끼리 사실이 엇갈리면 공식 기록(LaLiga)을 따르고, 엇갈린 내용은 본문이나 출처 쪽에 밝힌다. 공식 기록과 다른 선발 명단을 낸 기사는 쓰지 않는다.
 - Canva는 쓰지 않는다(사용자 결정, 2026. 12. 13.). 결과물은 로컬 PDF 하나다.
