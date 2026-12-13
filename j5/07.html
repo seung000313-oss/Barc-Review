@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J5 리뷰 상대 팀 평가</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>07</b>상대 팀 평가</span><span>레반테 2-4 바르셀로나</span></div>
+  <h2 class="t">레반테의 플랜과 한계</h2>
+  <p class="b" style="max-width: 650px">루이스 카스트루의 레반테는 지금까지 바르사가 만난 상대 가운데 가장 강했다(SI, 2026). 슈팅과 큰 기회에서 오히려 앞섰다.</p>
+  <dl class="dl" style="font-size: 13px; line-height: 1.6">
+    <dt>구성</dt><dd>라이언 앞에 톨리안·만디·델라·마누 산체스의 포백, 레케나와 라트코프 투톱의 4-4-2였다.</dd>
+    <dt>통한 것</dt><dd>슈팅 13개로 바르사(12개)보다 많았고 xG도 2.44로 비슷했다(SI, 2026). 59·60분 교체로 투입한 이반 로메로가 만회골을 넣었다.</dd>
+    <dt>한계</dt><dd>전반 19분까지 두 골을 내줬고 후반 시작 직후 만디가 페널티킥을 내줬다. 점유율은 25.3%에 그쳤다.</dd>
+    <dt>교체</dt><dd>59·60분 세 명, 71분 두 명을 바꿨다. 교체가 막판 두 골로 이어졌다.</dd>
+  </dl>
+
+  <div class="g12" style="margin-top: 6px">
+    <div style="grid-column: span 6; display: flex; flex-direction: column; gap: 8px">
+      <h3 class="s" style="margin: 0">숫자로 본 레반테</h3>
+      <table class="tb">
+        <thead><tr><th>항목</th><th style="text-align: right">레반테</th><th style="text-align: right">바르사</th></tr></thead>
+        <tbody>
+          <tr><td>점유율</td><td style="text-align: right">25.3%</td><td style="text-align: right">74.7%</td></tr>
+          <tr><td>패스 성공률</td><td style="text-align: right">69.8%</td><td style="text-align: right">91.2%</td></tr>
+          <tr><td>슈팅</td><td style="text-align: right">13</td><td style="text-align: right">12</td></tr>
+          <tr><td>xG</td><td style="text-align: right">2.44</td><td style="text-align: right">2.63</td></tr>
+        </tbody>
+      </table>
+      <p class="n">패스 성공률은 LaLiga 공식 기록으로 계산했고 xG는 SI 집계다.</p>
+    </div>
+    <div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 8px">
+      <h3 class="s" style="margin: 0">결정력</h3>
+      <table class="tb">
+        <thead><tr><th>구분</th><th style="text-align: right">레반테</th><th style="text-align: right">바르사</th></tr></thead>
+        <tbody>
+          <tr><td>유효 슈팅</td><td style="text-align: right">7</td><td style="text-align: right">6</td></tr>
+          <tr><td>선방</td><td style="text-align: right">2</td><td style="text-align: right">4</td></tr>
+          <tr><td>득점</td><td style="text-align: right">2</td><td style="text-align: right">4</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="jv">
+    <span>자비스 해석</span>
+    <span>레반테는 공을 내주더라도 기회의 질에서 버틸 수 있음을 보였다. 바르사가 주전을 뺀 순간을 노린 교체 타이밍이 효과를 냈다.</span>
+  </div>
+</div>
+</body>
+</html>

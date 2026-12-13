@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J7 리뷰 선수별 역할</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hd"><span><b>06</b>선수별 역할과 주요 기능</span><span>세비야 1-3 바르셀로나</span></div>
+  <h2 class="t">선수별 역할과 주요 기능</h2>
+  <p class="b" style="max-width: 650px">두 경기 연속 해트트릭의 하피냐(9.7)와 2도움의 야말(9.1)이 압도했다. 위기마다 수비를 막은 로드리(8.3)와 후반을 지휘한 페드리(8.1)도 높은 평가를 받았다.</p>
+
+  <table class="tb pl">
+    <thead><tr><th style="width: 92px">선수</th><th style="width: 44px">포지션</th><th style="width: 58px">출전(분)</th><th style="width: 72px">공식 기록</th><th>주요 장면</th><th style="width: 34px">평점</th></tr></thead>
+    <tbody>
+      <tr><td>리바코비치</td><td>GK</td><td>0-90+</td><td>선방 2</td><td>바르사 데뷔전 승리. 바쁘지 않았고 포파나의 헤더는 막을 수 없었다.</td><td>6.6</td></tr>
+      <tr><td>에릭 가르시아</td><td>RB</td><td>0-90+</td><td>-</td><td>코헤이아에게 붙지 못해 실점 크로스를 허용했다. 후반은 훨씬 침착했다.</td><td>7.7</td></tr>
+      <tr><td>쿠바르시</td><td>CB</td><td>0-90+</td><td>-</td><td>공에 먼저 가지 않아 실점의 빌미. 후방 배급은 여전히 훌륭했다.</td><td>7.3</td></tr>
+      <tr><td>크리스텐센</td><td>CB</td><td>0-59</td><td>1도움</td><td>수비가 뛰어났고 라인 돌파 패스로 동점골을 도왔다. 후반 부상 교체.</td><td>7.7</td></tr>
+      <tr><td>칸셀루</td><td>LB</td><td>0-90+</td><td>-</td><td>라싱전만큼 빛나지 않았고 눈에 띄는 영향이 없었다.</td><td>7.3</td></tr>
+      <tr><td>로드리</td><td>MF</td><td>0-90+</td><td>-</td><td>수비 위기에 여러 번 개입했다. 전반 마지막 1대1 직전 공을 빼앗았다.</td><td>8.3</td></tr>
+      <tr><td>페드리</td><td>MF</td><td>0-86</td><td>-</td><td>처음엔 흔들렸지만 후반 기회 창출 4회로 공격을 지휘했다.</td><td>8.1</td></tr>
+      <tr class="top"><td>야말</td><td>RW</td><td>0-90+</td><td>2도움</td><td>이른 골대 불운 뒤 후반을 장악했다. 관중 야유를 즐겼다.</td><td>9.1</td></tr>
+      <tr><td>페르민</td><td>AM</td><td>0-76</td><td>-</td><td>높은 위치 압박에 힘을 보탰지만 마지막 3분의 1에선 막혔다.</td><td>6.9</td></tr>
+      <tr><td>고든</td><td>LW</td><td>0-86</td><td>-</td><td>첫 골을 향한 조급함이 보였다. 빈 골문 기회를 놓쳤다.</td><td>7.1</td></tr>
+      <tr class="top"><td>하피냐</td><td>CF</td><td>0-77</td><td>3골</td><td>두 경기 연속 해트트릭. 리그 7경기 12골.</td><td>9.7</td></tr>
+      <tr class="sub sep"><td>헤라르드 마르틴</td><td>CB</td><td>59-</td><td>-</td><td>패스를 읽고 몸을 써서 전환 상황을 능숙하게 막았다.</td><td>7.2</td></tr>
+      <tr class="sub"><td>올모</td><td>AM</td><td>76-</td><td>-</td><td>고든에게 빈 골문 패스를 내줬지만 도움을 놓쳤다.</td><td>7.0</td></tr>
+      <tr class="sub"><td>아데예미</td><td>LW</td><td>77-</td><td>-</td><td>드리블로 수비를 넘어뜨렸지만 슈팅은 막혔다.</td><td>6.3</td></tr>
+      <tr class="sub"><td>베르날</td><td>MF</td><td>86-</td><td>-</td><td>평점 없음.</td><td>-</td></tr>
+      <tr class="sub"><td>가브리엘 제주스</td><td>CF</td><td>86-</td><td>-</td><td>평점 없음.</td><td>-</td></tr>
+    </tbody>
+  </table>
+  <p class="n">GK 골키퍼, RB·LB 오른쪽·왼쪽 풀백, CB 센터백, MF 미드필더, AM 공격형 미드필더, RW·LW 오른쪽·왼쪽 윙어, CF 최전방 공격수. 굵은 선 아래는 교체 투입 선수다. 평점은 SI(10점 만점)를 따랐다.</p>
+</div>
+</body>
+</html>

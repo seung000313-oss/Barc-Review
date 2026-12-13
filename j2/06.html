@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J2 리뷰 선수별 역할</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hd"><span><b>06</b>선수별 역할과 주요 기능</span><span>엘체 0-5 바르셀로나</span></div>
+  <h2 class="t">선수별 역할과 주요 기능</h2>
+  <p class="b" style="max-width: 650px">두 골의 하피냐(9.4)와 페르민(9.0)이 승리를 이끌었다. 데뷔전에서 도움 두 개를 올린 고든(8.2)과 왼쪽 풀백으로 뛴 에스파르트(8.5)도 높은 점수를 받았다.</p>
+
+  <table class="tb pl">
+    <thead><tr><th style="width: 92px">선수</th><th style="width: 44px">포지션</th><th style="width: 58px">출전(분)</th><th style="width: 72px">공식 기록</th><th>주요 장면</th><th style="width: 34px">평점</th></tr></thead>
+    <tbody>
+      <tr><td>주안 가르시아</td><td>GK</td><td>0-90+</td><td>선방 2</td><td>할 일은 적었지만 시즌 첫 1대1을 막아 엘체가 따라붙지 못하게 했다.</td><td>7.6</td></tr>
+      <tr><td>에릭 가르시아</td><td>RB</td><td>0-90+</td><td>-</td><td>30분 전 박스 안 걷어내기로 동점 위기를 막았다.</td><td>7.9</td></tr>
+      <tr><td>크리스텐센</td><td>CB</td><td>0-90+</td><td>-</td><td>패스를 하나도 실수하지 않으며 양 팀 최다 패스를 기록했다.</td><td>7.4</td></tr>
+      <tr><td>헤라르드 마르틴</td><td>CB</td><td>0-90+</td><td>-</td><td>수비 기여 13회로 팀 최다.</td><td>7.7</td></tr>
+      <tr><td>에스파르트</td><td>LB</td><td>0-90+</td><td>1도움</td><td>낯선 왼쪽에서 초반엔 불안했지만 압박으로 PK를 끌어냈고 79분 골을 도왔다.</td><td>8.5</td></tr>
+      <tr><td>베르날</td><td>MF</td><td>0-80</td><td>-</td><td>초반 패스 실수가 잦았지만 경기가 흐를수록 안정됐다.</td><td>7.7</td></tr>
+      <tr><td>가비</td><td>MF</td><td>0-45</td><td>-</td><td>45분 충돌 뒤 부상으로 나갔다.</td><td>6.5</td></tr>
+      <tr><td>야말</td><td>RW</td><td>0-65</td><td>-</td><td>공격진 가운데 관여가 가장 적었고 슈팅도 빗나갔다.</td><td>7.1</td></tr>
+      <tr class="top"><td>페르민</td><td>AM</td><td>0-90+</td><td>2골</td><td>조용하다가 71분과 79분 10분 사이 두 골을 넣었다.</td><td>9.0</td></tr>
+      <tr><td>아데예미</td><td>LW</td><td>0-65</td><td>1골</td><td>느린 출발 뒤 45+3분 바르사 첫 골.</td><td>8.0</td></tr>
+      <tr class="top"><td>하피냐</td><td>CF</td><td>0-80</td><td>2골 1도움</td><td>최전방에서 PK를 얻어 넣고 67분 두 번째 골, 아데예미의 골도 도왔다.</td><td>9.4</td></tr>
+      <tr class="sub sep"><td>페드리</td><td>MF</td><td>45-</td><td>-</td><td>아직 감각을 찾는 중이지만 효율적이었다.</td><td>6.5</td></tr>
+      <tr class="sub"><td>올모</td><td>AM</td><td>65-</td><td>-</td><td>시도한 패스 15개를 모두 성공했다.</td><td>6.2</td></tr>
+      <tr class="sub"><td>고든</td><td>CF</td><td>65-</td><td>2도움</td><td>데뷔전 들어온 지 5분 만에 도움 두 개.</td><td>8.2</td></tr>
+      <tr class="sub"><td>칸셀루</td><td>DF</td><td>80-</td><td>-</td><td>세 번째 바르사 복귀전. 평점 없음.</td><td>-</td></tr>
+      <tr class="sub"><td>쿤데</td><td>DF</td><td>80-</td><td>-</td><td>평점 없음.</td><td>-</td></tr>
+    </tbody>
+  </table>
+  <p class="n">GK 골키퍼, RB·LB 오른쪽·왼쪽 풀백, CB 센터백, DF 수비수, MF 미드필더, AM 공격형 미드필더, RW·LW 오른쪽·왼쪽 윙어, CF 최전방 공격수. 굵은 선 아래는 교체 투입 선수다. 평점은 SI(FotMob 집계, 10점 만점)를 따랐다. Yahoo Noticias와 GOAL에서는 이 경기 평점 기사를 찾지 못했다.</p>
+</div>
+</body>
+</html>

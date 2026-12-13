@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J2 리뷰 시사점</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>08</b>시사점과 다음 경기 과제</span><span>엘체 0-5 바르셀로나</span></div>
+  <h2 class="t">시사점과 다음 경기 과제</h2>
+  <p class="b" style="max-width: 650px">시즌 첫 경기에서 9번 없는 공격이 다섯 골을 만들었다. 다만 가비의 부상과 야말의 더딘 컨디션이 걱정으로 남았다.</p>
+  <ol class="ol" style="font-size: 13px; line-height: 1.65; gap: 9px">
+    <li><span>1</span><span>하피냐 최전방 실험이 통했다. PK를 얻어 넣고 두 골을 기록했으며 압박으로 엘체 빌드업을 흔들었다(SI, 2026).</span></li>
+    <li><span>2</span><span>고든과 아데예미, 새 얼굴 둘이 데뷔전에서 골과 도움을 올렸다.</span></li>
+    <li><span>3</span><span>가비가 시즌 첫 경기 45분 만에 부상으로 나갔다. 지난 3년 사이 20개월 가까이 결장한 이력이 있어 걱정이 크다(SI, 2026).</span></li>
+    <li><span>4</span><span>야말은 지난 시즌 막판 햄스트링 부상 뒤 아직 예전 모습을 되찾지 못했다(SI, 2026).</span></li>
+    <li><span>5</span><span>발데가 명단에서 빠진 날 에스파르트가 왼쪽 풀백으로 가능성을 보였다.</span></li>
+  </ol>
+
+  <div class="jv" style="margin-top: 6px">
+    <span>자비스 해석</span>
+    <span>압박에서 시작한 첫 골과 교체 선수가 만든 후반 골은 플릭 2기 3년째의 바르사가 여전히 같은 원칙으로 움직인다는 점을 보여 줬다. 1라운드 아틀레틱전에서 야말이 살아나느냐가 관건이다.</span>
+  </div>
+
+  <h3 class="s" style="margin: 8px 0 0">최근 세 경기 비교</h3>
+  <table class="tb">
+    <thead><tr><th style="width: 80px">경기</th><th style="width: 132px">결과</th><th style="width: 70px">점유율</th><th style="width: 60px">슈팅</th><th>실점 장면</th><th style="width: 118px">최고 평점</th></tr></thead>
+    <tbody>
+      <tr><td>J2</td><td>엘체전 5-0 승</td><td>54.4%</td><td>11</td><td>무실점</td><td>하피냐 9.4</td></tr>
+    </tbody>
+  </table>
+  <p class="n">시즌 첫 경기라 비교할 이전 라운드가 없다. 평점은 SI(FotMob) 기준이다.</p>
+
+  <div class="g12" style="margin-top: 10px">
+    <div style="grid-column: 6 / span 7; border-top: 1.5px solid var(--cy); padding-top: 10px; display: grid; grid-template-columns: 64px 1fr; row-gap: 6px; font-size: 13px; line-height: 1.5">
+      <span style="color: var(--sub)">다음 경기</span><span style="font-weight: 700">바르셀로나 대 아틀레틱(1라운드, 미뤄진 경기)</span>
+      <span style="color: var(--sub)">일시</span><span>2026. 8. 27.(목), 홈</span>
+      <span style="color: var(--sub)">장소</span><span>스포티파이 캄프 노우</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

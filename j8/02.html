@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J8 리뷰 경기 요약</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>02</b>경기 요약</span><span>바르셀로나 3-0 게타페</span></div>
+  <h2 class="t">경기 요약</h2>
+  <p class="b" style="max-width: 660px">고든이 2분 만에 바르사 첫 골을 넣었고 제주스가 첫 선발 경기에서 추가골을 넣었다. 후반 쿤데가 야말의 크로스를 마무리했다. 2026. 10. 10.(토) 18:30(현지), 스포티파이 캄프 노우.</p>
+
+  <table class="tb ev">
+    <thead><tr><th style="width: 62px">분</th><th style="width: 396px">이벤트</th><th>의미</th></tr></thead>
+    <tbody>
+      <tr class="gl"><td>2'</td><td>1-0 고든 오른발. 박스 앞에서 수비 둘을 제치고 슈팅, 마리오 마르틴 맞고 굴절</td><td>고든 바르사 첫 골</td></tr>
+      <tr class="gl"><td>30'</td><td>2-0 제주스 오른발. 센터백의 공을 빼앗아 박스로 몰고 들어가 반대편 구석</td><td>첫 선발 경기 골</td></tr>
+      <tr><td>34'</td><td>게타페 키코 페메니아 경고</td><td></td></tr>
+      <tr><td>37'</td><td>게타페 압카르(자이드 로메로 부상 교체)</td><td></td></tr>
+      <tr><td>45+2' / 46'</td><td>게타페 모히카 경고 / 올모 경고</td><td></td></tr>
+      <tr><td>61'</td><td>페르민(가비), 페드리(올모)</td><td></td></tr>
+      <tr><td>65'</td><td>게타페 사트리아노·다빈치·보셀리 동시 투입</td><td></td></tr>
+      <tr><td>71' / 72'</td><td>게타페 보셀리 경고 / 베르날(로드리), 아데예미(고든)</td><td></td></tr>
+      <tr class="gl"><td>73'</td><td>3-0 쿤데 왼발. 코너킥 뒤 야말의 크로스를 가까이서</td><td>쿤데 시즌 첫 골</td></tr>
+      <tr><td>75'</td><td>게타페 테라츠 경고</td><td></td></tr>
+      <tr><td>82' / 85'</td><td>함자 압델카림(제주스) / 게타페 사조노프</td><td></td></tr>
+      <tr><td>90+1'</td><td>페르민 경고</td><td></td></tr>
+    </tbody>
+  </table>
+
+  <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 2px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <span style="font-size: 14px; font-weight: 700">주요 지표</span>
+      <span style="font-size: 12px; color: var(--sub)">LaLiga 공식 · 왼쪽 바르셀로나, 오른쪽 게타페</span>
+    </div>
+    <div class="kpi">
+      <div><span class="l">점유율</span><span class="v">82.7%<small>17.3%</small></span><span class="bar"><i style="width:82.7%"></i><u style="width:17.3%"></u></span></div>
+      <div><span class="l">슈팅</span><span class="v">23<small>4</small></span><span class="bar"><i style="width:85.2%"></i><u style="width:14.8%"></u></span></div>
+      <div><span class="l">유효 슈팅</span><span class="v">8<small>1</small></span><span class="bar"><i style="width:88.9%"></i><u style="width:11.1%"></u></span></div>
+      <div><span class="l">코너킥</span><span class="v">9<small>3</small></span><span class="bar"><i style="width:75%"></i><u style="width:25%"></u></span></div>
+      <div><span class="l">파울</span><span class="v">9<small>11</small></span><span class="bar"><i style="width:45%"></i><u style="width:55%"></u></span></div>
+      <div><span class="l">패스(성공)</span><span class="v">858<small>173</small></span><span class="bar"><i style="width:83.2%"></i><u style="width:16.8%"></u></span></div>
+    </div>
+    <span class="n">성공 패스는 바르사 783개, 게타페 108개다. 게타페 xG는 0.12에 그쳤고 바르사는 네 경기 만에 무실점을 기록했다(SI, 2026).</span>
+  </div>
+
+  <div class="g12" style="border-top: 1px solid var(--line); padding-top: 12px; font-size: 13px; line-height: 1.6">
+    <div style="grid-column: span 6; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-weight: 700; color: var(--cy)">바르셀로나 4-2-3-1</span>
+      <span>주안 가르시아; 쿤데, 에릭 가르시아, 헤라르드 마르틴, 에스파르트; 로드리, 가비; 야말, 올모, 고든; 가브리엘 제주스</span>
+    </div>
+    <div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 4px; color: #C3CADB">
+      <span style="font-weight: 700; color: var(--yl)">게타페 5-4-1</span>
+      <span>다비드 소리아; 구델리, 제네, 모히카, 키코 페메니아, 자이드 로메로; 안드레스 가르시아, 마리오 마르틴, 테라츠, 프란초; 이반 아손</span>
+    </div>
+  </div>
+
+  <div class="jv">
+    <span>자비스 메모</span>
+    <span>공식 기록과 현지 보도를 교차해 재구성했다. 경기 영상은 쓰지 않았다. 보도에 없는 판단은 '자비스 해석'으로 따로 표시했다.</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J3 리뷰 경기 요약</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>02</b>경기 요약</span><span>바르셀로나 5-2 라요 바예카노</span></div>
+  <h2 class="t">경기 요약</h2>
+  <p class="b" style="max-width: 660px">라요가 12분 먼저 넣었지만 바르사는 19·21분 연속 골로 뒤집었다. 후반 자책골과 하피냐·야말의 두 번째 골로 5-2를 만들었다. 2026. 8. 31.(월) 21:30(현지), 스포티파이 캄프 노우.</p>
+
+  <table class="tb ev">
+    <thead><tr><th style="width: 62px">분</th><th style="width: 396px">이벤트</th><th>의미</th></tr></thead>
+    <tbody>
+      <tr class="op"><td>12'</td><td>0-1 카멜로 왼발. 알바로 가르시아가 쿤데를 제치고 연결</td><td>시즌 첫 실점</td></tr>
+      <tr class="gl"><td>19'</td><td>1-1 하피냐 왼발. 페드리에서 시작해 에스파르트의 원터치 패스로 침투, 골문 구석에 낮게</td><td>빠른 반격</td></tr>
+      <tr class="gl"><td>21'</td><td>2-1 야말 왼발. 베르날의 역압박 뒤 박스 앞에서 수비 둘을 떼어 내고 가까운 골대 상단</td><td>2분 만의 역전</td></tr>
+      <tr><td>33'</td><td>라요 페드로사(베르트로우드 부상 교체)</td><td>야말에게 시달린 왼쪽 수비 교체</td></tr>
+      <tr><td>45+1'</td><td>쿤데의 골이 VAR 판독 뒤 취소</td><td></td></tr>
+      <tr class="gl"><td>51'</td><td>3-1 르죈 자책골. 고든이 하피냐에게 보낸 크로스를 걷어내려다 자기 골문으로</td><td>후반 초반 공세의 결실</td></tr>
+      <tr><td>57' / 58'</td><td>라요 페드로 디아스(부아레), 프란 페레스(데 프루토스)</td><td></td></tr>
+      <tr class="op"><td>59'</td><td>3-2 카멜로 헤더. 우나이 로페스의 코너킥</td><td>세트피스 실점</td></tr>
+      <tr><td>64'</td><td>페르민(올모), 로드리(베르날)</td><td></td></tr>
+      <tr class="gl"><td>71'</td><td>4-2 하피냐 왼발. 고든의 뒤꿈치 패스</td><td>한 골 차에서 달아나는 골</td></tr>
+      <tr><td>75' / 77' / 78'</td><td>라요 알레망·은테카 / 아데예미(고든), 칸셀루(페드리)</td><td></td></tr>
+      <tr><td>86' / 90'</td><td>함자 압델카림(하피냐) / 페드로사 경고</td><td></td></tr>
+      <tr class="gl"><td>90'</td><td>5-2 야말 왼발. 아데예미의 패스를 박스 밖에서 낮게 차 넣음</td><td>야말 두 골</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 2px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <span style="font-size: 14px; font-weight: 700">주요 지표</span>
+      <span style="font-size: 12px; color: var(--sub)">LaLiga 공식 · 왼쪽 바르셀로나, 오른쪽 라요</span>
+    </div>
+    <div class="kpi">
+      <div><span class="l">점유율</span><span class="v">68.5%<small>31.5%</small></span><span class="bar"><i style="width:68.5%"></i><u style="width:31.5%"></u></span></div>
+      <div><span class="l">슈팅</span><span class="v">26<small>11</small></span><span class="bar"><i style="width:70.3%"></i><u style="width:29.7%"></u></span></div>
+      <div><span class="l">유효 슈팅</span><span class="v">9<small>5</small></span><span class="bar"><i style="width:64.3%"></i><u style="width:35.7%"></u></span></div>
+      <div><span class="l">코너킥</span><span class="v">9<small>5</small></span><span class="bar"><i style="width:64.3%"></i><u style="width:35.7%"></u></span></div>
+      <div><span class="l">파울</span><span class="v">4<small>11</small></span><span class="bar"><i style="width:26.7%"></i><u style="width:73.3%"></u></span></div>
+      <div><span class="l">패스(성공)</span><span class="v">648<small>286</small></span><span class="bar"><i style="width:69.4%"></i><u style="width:30.6%"></u></span></div>
+    </div>
+    <span class="n">성공 패스는 바르사 585개, 라요 212개다. 선방은 카르데나스 5회, 주안 가르시아 3회였다. 바르사는 xG 2.83으로 다섯 골을 넣었다(SI, 2026).</span>
+  </div>
+
+  <div class="g12" style="border-top: 1px solid var(--line); padding-top: 12px; font-size: 13px; line-height: 1.6">
+    <div style="grid-column: span 6; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-weight: 700; color: var(--cy)">바르셀로나 4-2-3-1</span>
+      <span>주안 가르시아; 쿤데, 쿠바르시, 크리스텐센, 에스파르트; 베르날, 페드리; 야말, 올모, 고든; 하피냐</span>
+    </div>
+    <div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 4px; color: #C3CADB">
+      <span style="font-weight: 700; color: var(--yl)">라요 4-2-3-1</span>
+      <span>카르데나스; 바이우, 르죈, 베르트로우드, 파테 시스; 부아레, 오스카르 발렌틴; 데 프루토스, 우나이 로페스, 알바로 가르시아; 카멜로</span>
+    </div>
+  </div>
+
+  <div class="jv">
+    <span>자비스 메모</span>
+    <span>공식 기록과 현지 보도를 교차해 재구성했다. 경기 영상은 쓰지 않았다. 보도에 없는 판단은 '자비스 해석'으로 따로 표시했다.</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J2 리뷰 경기 요약</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>02</b>경기 요약</span><span>엘체 0-5 바르셀로나</span></div>
+  <h2 class="t">경기 요약</h2>
+  <p class="b" style="max-width: 660px">시즌 첫 경기였다. 1라운드 아틀레틱전이 미뤄져 바르사는 2라운드 엘체 원정으로 시즌을 열었고, 전반 두 골과 후반 세 골로 0-5 대승을 거뒀다. 2026. 8. 23.(일) 21:30(현지), 마르티네스 발레로.</p>
+
+  <table class="tb ev">
+    <thead><tr><th style="width: 62px">분</th><th style="width: 396px">이벤트</th><th>의미</th></tr></thead>
+    <tbody>
+      <tr class="gl"><td>14'</td><td>0-1 하피냐 PK. 에스파르트의 압박으로 끊은 공을 페르민이 연결했고, 하피냐가 돌파하다 추스트에게 걸림</td><td>압박에서 나온 첫 골</td></tr>
+      <tr><td>30분 전후</td><td>에릭 가르시아가 박스 안에서 결정적인 걷어내기. 주안 가르시아는 1대1을 막음</td><td>엘체의 동점 기회 무산</td></tr>
+      <tr><td>33'</td><td>알리 우아리 경고</td><td></td></tr>
+      <tr><td>45'</td><td>페드리(가비 부상 교체)</td><td>가비, 시즌 첫 경기에서 부상</td></tr>
+      <tr class="gl"><td>45+3'</td><td>0-2 아데예미 오른발. 베르날과 야말의 연결 뒤 하피냐의 역습 패스</td><td>아데예미 바르사 첫 골</td></tr>
+      <tr><td>64' / 65'</td><td>엘체 세페다·부오나노테·네투 / 바르사 올모(아데예미), 고든(야말)</td><td>고든이 최전방, 하피냐는 오른쪽으로</td></tr>
+      <tr class="gl"><td>67'</td><td>0-3 하피냐 왼발. 고든의 패스</td><td>고든 투입 2분 만의 도움</td></tr>
+      <tr><td>60분대</td><td>부오나노테의 중거리 슈팅이 골대를 맞힘</td><td>엘체의 가장 큰 기회</td></tr>
+      <tr class="gl"><td>71'</td><td>0-4 페르민 오른발. 고든의 패스</td><td>고든 도움 두 개</td></tr>
+      <tr class="gl"><td>79'</td><td>0-5 페르민 왼발. 에스파르트의 패스를 받아 돌아서며 마무리</td><td>페르민 10분 사이 두 골</td></tr>
+      <tr><td>80' / 81'</td><td>쿤데(베르날), 칸셀루(하피냐) / 엘체 비가스(레돈도)</td><td>칸셀루 세 번째 바르사 복귀전</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 2px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <span style="font-size: 14px; font-weight: 700">주요 지표</span>
+      <span style="font-size: 12px; color: var(--sub)">LaLiga 공식 · 왼쪽 바르셀로나, 오른쪽 엘체</span>
+    </div>
+    <div class="kpi">
+      <div><span class="l">점유율</span><span class="v">54.4%<small>45.6%</small></span><span class="bar"><i style="width:54.4%"></i><u style="width:45.6%"></u></span></div>
+      <div><span class="l">슈팅</span><span class="v">11<small>7</small></span><span class="bar"><i style="width:61.1%"></i><u style="width:38.9%"></u></span></div>
+      <div><span class="l">유효 슈팅</span><span class="v">7<small>2</small></span><span class="bar"><i style="width:77.8%"></i><u style="width:22.2%"></u></span></div>
+      <div><span class="l">큰 기회</span><span class="v">8<small>3</small></span><span class="bar"><i style="width:72.7%"></i><u style="width:27.3%"></u></span></div>
+      <div><span class="l">파울</span><span class="v">12<small>13</small></span><span class="bar"><i style="width:48%"></i><u style="width:52%"></u></span></div>
+      <div><span class="l">패스(성공)</span><span class="v">533<small>436</small></span><span class="bar"><i style="width:55%"></i><u style="width:45%"></u></span></div>
+    </div>
+    <span class="n">성공 패스는 바르사 463개, 엘체 349개다. 바르사는 유효 슈팅 7개로 다섯 골을 넣었다. 기대 득점(xG)은 바르사 4.13, 엘체 0.72였다(SI, 2026).</span>
+  </div>
+
+  <div class="g12" style="border-top: 1px solid var(--line); padding-top: 12px; font-size: 13px; line-height: 1.6">
+    <div style="grid-column: span 6; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-weight: 700; color: var(--cy)">바르셀로나 4-2-3-1</span>
+      <span>주안 가르시아; 에릭 가르시아, 크리스텐센, 헤라르드 마르틴, 에스파르트; 베르날, 가비; 야말, 페르민, 아데예미; 하피냐</span>
+    </div>
+    <div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 4px; color: #C3CADB">
+      <span style="font-weight: 700; color: var(--yl)">엘체 5-4-1</span>
+      <span>디투로; 상가레, 레돈도, 헤르만 발레라, 추스트, 아펜그루버; 아과도, 알리 우아리, 비야르, 모렌테; 니뇨</span>
+    </div>
+  </div>
+
+  <div class="jv">
+    <span>자비스 메모</span>
+    <span>공식 기록과 현지 보도를 교차해 재구성했다. 경기 영상은 쓰지 않았다. 보도에 없는 판단은 '자비스 해석'으로 따로 표시했다.</span>
+  </div>
+</div>
+</body>
+</html>

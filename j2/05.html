@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J2 리뷰 시퀀스</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>05</b>시퀀스별 전술 해제</span><span>엘체 0-5 바르셀로나</span></div>
+  <figure class="fig">
+    <figcaption>그래픽 3 · 45+3분 0-2: 하피냐의 역습 패스, 아데예미의 데뷔 골</figcaption>
+    <div style="display: flex; gap: 18px; align-items: flex-start">
+      <svg viewBox="440 110 304 290" width="360" height="343" style="flex: none" role="img" aria-label="45+3분 0-2: 하피냐의 역습 패스, 아데예미의 데뷔 골">
+        <defs><marker id="anc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2BE4FF"/></marker><marker id="asc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2BE4FF"/></marker><marker id="anm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF2E63"/></marker><marker id="asm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FF2E63"/></marker><marker id="any" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFD60A"/></marker><marker id="asy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FFD60A"/></marker><marker id="ang" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B94B2"/></marker><marker id="asg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B94B2"/></marker></defs>
+        <g fill="none" stroke="#3A4670" stroke-width="1.5">
+        <rect x="24" y="64" width="712" height="380"/>
+        <line x1="380" y1="64" x2="380" y2="444"/>
+        <circle cx="380" cy="254" r="48"/>
+        <rect x="624" y="141" width="112" height="226"/>
+        <rect x="698" y="211" width="38" height="86"/>
+        <circle cx="661" cy="254" r="2" fill="#3A4670"/>
+        </g>
+        <line x1="736" y1="230" x2="736" y2="278" stroke="#E8EDF7" stroke-width="4"/>
+        <line x1="482" y1="296" x2="588" y2="212" stroke="#2BE4FF" fill="none" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#anc)"/>
+        <path d="M612 212 Q640 230 652 250" stroke="#FF2E63" fill="none" stroke-width="2.5" stroke-dasharray="1 5" stroke-linecap="round" marker-end="url(#anm)"/>
+        <line x1="660" y1="254" x2="732" y2="254" stroke="#FF2E63" fill="none" stroke-width="4.5" marker-end="url(#asm)"/>
+        <g font-size="13" text-anchor="middle" fill="#E8EDF7">
+        <circle cx="470" cy="300" r="11" fill="#2BE4FF"/>
+        <text x="470" y="328" text-anchor="middle">하피냐</text>
+        <circle cx="600" cy="210" r="11" fill="#FF2E63"/>
+        <text x="600" y="238" text-anchor="middle" fill="#FF2E63" font-weight="700">아데예미</text>
+        <circle cx="726" cy="254" r="10" fill="#0A0D1C" stroke="#FFD60A" stroke-width="3"/>
+        <text x="712" y="228" text-anchor="middle">디투로</text>
+        </g>
+        <text x="530" y="270" font-size="15" font-weight="700" fill="#FF2E63" text-anchor="middle">①</text>
+        <text x="642" y="222" font-size="15" font-weight="700" fill="#FF2E63" text-anchor="middle">②</text>
+        <text x="700" y="240" font-size="15" font-weight="700" fill="#FF2E63" text-anchor="middle">③</text>
+        </svg>
+      <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 4px">
+        <ol class="ol" style="font-size: 13px; line-height: 1.5"><li><span>①</span><span>베르날과 야말이 중원에서 연결해 역습 시작</span></li><li><span>②</span><span>하피냐가 공간으로 침투한 아데예미에게 패스</span></li><li><span>③</span><span>아데예미가 박스 중앙에서 오른발로 마무리, 0-2</span></li></ol>
+        <div style="display: grid; grid-template-columns: 34px 1fr; row-gap: 6px; column-gap: 8px; font-size: 12px; color: var(--sub); align-items: center">
+          <svg width="34" height="8"><line x1="0" y1="4" x2="34" y2="4" stroke="#2BE4FF" stroke-width="2" stroke-dasharray="7 5"/></svg><span>롱패스·이동</span>
+          <svg width="34" height="8"><line x1="1" y1="4" x2="34" y2="4" stroke="#FF2E63" stroke-width="2.5" stroke-dasharray="1 5" stroke-linecap="round"/></svg><span>드리블·침투</span>
+          <svg width="34" height="8"><line x1="0" y1="4" x2="34" y2="4" stroke="#FF2E63" stroke-width="4.5"/></svg><span>슈팅</span>
+        </div>
+        <p class="b" style="font-size: 13px; line-height: 1.55">아데예미는 리그 데뷔전에서 바르사 첫 골을 넣었다(FC Barcelona, 2026).</p>
+        <p class="n">위치는 보도를 바탕으로 한 개략도다.</p>
+      </div>
+    </div>
+  </figure>
+  <h3 class="s" style="margin-top: 4px"><small>시퀀스 3 · 46~79분</small>고든 투입 뒤 12분 사이 세 골</h3>
+  <ul class="ul">
+    <li>65분 고든과 올모가 들어왔다. 고든이 최전방, 하피냐가 오른쪽으로 옮겼다(SI, 2026).</li>
+    <li>67분 고든의 패스로 하피냐가 두 번째 골을 넣었고, 71분 고든이 페르민에게 골을 차려 줬다.</li>
+    <li>79분 페르민이 에스파르트의 패스를 받아 몸을 돌리며 마무리했다. 엘체는 부오나노테의 슈팅이 골대를 맞힌 것이 가장 아까웠다.</li>
+  </ul>
+  <figure class="fig">
+    <figcaption>그래픽 4 · 다섯 골의 출발점</figcaption>
+    <div class="flow" style="margin-top: 2px">
+      <div class="lb">14'</div><div class="bx">에스파르트의 압박</div><div class="bx">하피냐 돌파, 추스트 반칙</div><div class="bx end gl">하피냐 PK 골</div>
+      <div class="lb">45+3'</div><div class="bx">베르날·야말 연결</div><div class="bx">하피냐 역습 패스</div><div class="bx end gl">아데예미 골</div>
+      <div class="lb">67'</div><div class="bx">고든 투입</div><div class="bx">고든의 패스</div><div class="bx end gl">하피냐 왼발 골</div>
+      <div class="lb">71'</div><div class="bx">고든의 침투</div><div class="bx">페르민에게 패스</div><div class="bx end gl">페르민 오른발 골</div>
+      <div class="lb">79'</div><div class="bx">에스파르트의 패스</div><div class="bx">페르민이 돌아섬</div><div class="bx end gl">페르민 왼발 골</div>
+    </div>
+    <p class="n">LaLiga 공식 기록과 FC Barcelona 기사를 바탕으로 정리했다.</p>
+  </figure>
+  <div class="jv">
+    <span>자비스 해석</span>
+    <span>고든이 최전방에 서자 하피냐가 측면에서 더 자유로워졌다. 9번 없는 바르사가 앞으로 고든과 하피냐의 자리 바꾸기로 해법을 찾을 수 있다는 첫 신호로 보인다.</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J2 리뷰 상대 팀 평가</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>07</b>상대 팀 평가</span><span>엘체 0-5 바르셀로나</span></div>
+  <h2 class="t">엘체의 플랜과 한계</h2>
+  <p class="b" style="max-width: 650px">엘체는 5-4-1로 내려앉아 맞섰고 전반에는 바르사와 대등하게 겨뤘다. 그러나 큰 기회 세 번을 모두 놓쳤고, 후반 교체로 들어온 고든을 막지 못했다.</p>
+  <dl class="dl" style="font-size: 13px; line-height: 1.6">
+    <dt>구성</dt><dd>디투로 앞에 다섯 명의 수비를 세우고 네 명의 미드필더, 니뇨 원톱으로 섰다.</dd>
+    <dt>통한 것</dt><dd>전반 바르사의 지배를 막았다. SI는 바르사가 전반 경기를 압도하지 못했다고 썼다(SI, 2026).</dd>
+    <dt>한계</dt><dd>큰 기회 세 번을 모두 놓쳤다. 주안 가르시아와의 1대1, 부오나노테의 골대 맞힌 슈팅이 아쉬웠다.</dd>
+    <dt>교체</dt><dd>64분 세 명을 바꿨지만 그 직후 바르사의 교체 카드에 12분 사이 세 골을 내줬다.</dd>
+  </dl>
+
+  <div class="g12" style="margin-top: 6px">
+    <div style="grid-column: span 6; display: flex; flex-direction: column; gap: 8px">
+      <h3 class="s" style="margin: 0">숫자로 본 엘체</h3>
+      <table class="tb">
+        <thead><tr><th>항목</th><th style="text-align: right">엘체</th><th style="text-align: right">바르사</th></tr></thead>
+        <tbody>
+          <tr><td>점유율</td><td style="text-align: right">45.6%</td><td style="text-align: right">54.4%</td></tr>
+          <tr><td>패스 성공률</td><td style="text-align: right">80.0%</td><td style="text-align: right">86.9%</td></tr>
+          <tr><td>큰 기회</td><td style="text-align: right">3</td><td style="text-align: right">8</td></tr>
+          <tr><td>xG</td><td style="text-align: right">0.72</td><td style="text-align: right">4.13</td></tr>
+        </tbody>
+      </table>
+      <p class="n">패스 성공률은 LaLiga 공식 기록으로 계산했고 xG는 SI 집계다.</p>
+    </div>
+    <div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 8px">
+      <h3 class="s" style="margin: 0">결정력</h3>
+      <table class="tb">
+        <thead><tr><th>구분</th><th style="text-align: right">엘체</th><th style="text-align: right">바르사</th></tr></thead>
+        <tbody>
+          <tr><td>슈팅</td><td style="text-align: right">7</td><td style="text-align: right">11</td></tr>
+          <tr><td>유효 슈팅</td><td style="text-align: right">2</td><td style="text-align: right">7</td></tr>
+          <tr><td>득점</td><td style="text-align: right">0</td><td style="text-align: right">5</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="jv">
+    <span>자비스 해석</span>
+    <span>엘체는 점유율 45.6%로 공을 아주 내주지는 않았다. 다만 바르사가 유효 슈팅 7개 중 5개를 골로 바꾸면서 경기 내용보다 점수 차가 크게 벌어진 것으로 보인다.</span>
+  </div>
+</div>
+</body>
+</html>

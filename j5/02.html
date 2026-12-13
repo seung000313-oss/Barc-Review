@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>J5 리뷰 경기 요약</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Black+Han+Sans&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../pages/base.css">
+<style>
+.ev td{padding:3px 8px 3px 0}
+.ev td:first-child{font-weight:700;font-size:12px;font-variant-numeric:tabular-nums;padding-top:4px;white-space:nowrap}
+.ev tr.gl td:first-child{color:var(--mg)}
+.ev tr.op td:first-child{color:var(--yl)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px}
+.kpi>div{display:flex;flex-direction:column;gap:5px}
+.kpi .l{font-size:12px;color:var(--sub)}
+.kpi .v{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-weight:500;color:var(--sub);font-size:14px;margin-left:4px}
+.kpi .bar{display:flex;height:4px}
+.kpi .bar i{display:block;background:var(--cy)}
+.kpi .bar u{display:block;background:var(--line)}
+.pl td{padding:6px 8px 6px 0}
+.pl td:nth-child(3){font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pl td:nth-child(4){white-space:nowrap}
+.pl td:last-child,.pl th:last-child{text-align:right;padding-right:0}
+.pl td:last-child{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--cy)}
+.pl tr.sub td:first-child{color:var(--sub)}
+.pl tr.top td:nth-child(4),.pl tr.top td:last-child{color:var(--mg);font-weight:700}
+.pl tr.sep td{border-top:1.5px solid var(--cy)}
+.flow{display:grid;grid-template-columns:64px repeat(3,minmax(0,1fr));column-gap:16px;row-gap:7px;align-items:stretch;font-size:12px;line-height:1.35}
+.flow .lb{display:flex;align-items:center;font-weight:700;font-size:13px;border-top:1px solid var(--cy);padding-top:2px}
+.flow .bx{position:relative;border:1px solid #E8EDF7;padding:5px 8px;display:flex;align-items:center}
+.flow .bx:not(.end)::after{content:'';position:absolute;right:-14px;top:50%;width:11px;border-top:1px solid var(--cy)}
+.flow .bx:not(.end)::before{content:'';position:absolute;right:-15px;top:calc(50% - 3px);border-left:5px solid var(--cy);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.flow .miss{border:1px dashed var(--sub);color:var(--sub)}
+.flow .gl{background:#FF2E63;border-color:#FF2E63;color:#0A0D1C;font-weight:700}
+.flow .og{background:#FFD60A;border-color:#FFD60A;color:#0A0D1C;font-weight:700}
+.flow .hd2{grid-column:1/-1;font-size:12px;font-weight:700;margin-top:4px}
+.src{margin:0;padding:0;list-style:none;font-size:12px;line-height:1.5}
+.src li{display:grid;grid-template-columns:24px 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
+.src li>span:first-child{color:var(--cy);font-weight:700}
+.src b{font-weight:700;font-size:13px}
+.src em{font-style:normal;color:var(--sub)}
+.src a{display:block;color:var(--sub);word-break:break-all;font-size:11.5px}
+
+</style>
+</head>
+<body>
+<div class="page" style="gap: 10px">
+  <div class="hd"><span><b>02</b>경기 요약</span><span>레반테 2-4 바르셀로나</span></div>
+  <h2 class="t">경기 요약</h2>
+  <p class="b" style="max-width: 660px">에스파르트의 데뷔골과 야말의 두 골로 3-0을 만들었다. 이후 레반테가 두 골을 따라붙었고 아데예미가 추가 시간에 승부를 끝냈다. 2026. 9. 13.(일) 16:15(현지), 시우타트 데 발렌시아.</p>
+
+  <table class="tb ev">
+    <thead><tr><th style="width: 62px">분</th><th style="width: 396px">이벤트</th><th>의미</th></tr></thead>
+    <tbody>
+      <tr class="gl"><td>5'</td><td>0-1 에스파르트 오른발. 하피냐의 패스를 박스 중앙에서 낮게</td><td>19세 수비수의 1군 첫 골</td></tr>
+      <tr class="gl"><td>19'</td><td>0-2 야말 왼발. 하피냐의 패스를 빈 골문에 밀어 넣음</td><td>하피냐 두 번째 도움</td></tr>
+      <tr><td>31'</td><td>레반테 레케나의 페널티킥 요구, VAR 판독 뒤 무산</td><td></td></tr>
+      <tr><td>45+1' / 45+5'</td><td>헤라르드 마르틴 경고 / 레반테 우고 소텔로 경고</td><td></td></tr>
+      <tr><td>46'</td><td>크리스텐센(헤라르드 마르틴 부상 교체)</td><td>얼굴을 맞아 코피</td></tr>
+      <tr class="gl"><td>48'</td><td>0-3 야말 PK 왼발. 만디의 반칙으로 얻은 페널티킥</td><td>후반 시작 직후</td></tr>
+      <tr><td>59' / 60'</td><td>레반테 바르델리, 오스카르 레이, 이반 로메로 투입</td><td></td></tr>
+      <tr><td>66' / 67'</td><td>올모(야말), 베르날(페드리) / 아데예미(고든)</td><td></td></tr>
+      <tr><td>71'</td><td>레반테 나초 페레스, 은두퀘 투입</td><td></td></tr>
+      <tr class="op"><td>79'</td><td>1-3 이반 로메로 오른발. 에스파르트의 실수 뒤 가까이서</td><td>교체 선수의 만회골</td></tr>
+      <tr><td>80'</td><td>칸셀루(에스파르트)</td><td></td></tr>
+      <tr class="op"><td>88'</td><td>2-3 브루게 오른발. 역습에서 박스 중앙 낮게</td><td>한 골 차</td></tr>
+      <tr class="gl"><td>90+3'</td><td>2-4 아데예미 오른발. 베르날의 패스를 받아 개인 돌파 뒤 마무리</td><td>승부를 끝낸 골</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 2px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <span style="font-size: 14px; font-weight: 700">주요 지표</span>
+      <span style="font-size: 12px; color: var(--sub)">LaLiga 공식 · 왼쪽 바르셀로나, 오른쪽 레반테</span>
+    </div>
+    <div class="kpi">
+      <div><span class="l">점유율</span><span class="v">74.7%<small>25.3%</small></span><span class="bar"><i style="width:74.7%"></i><u style="width:25.3%"></u></span></div>
+      <div><span class="l">슈팅</span><span class="v">12<small>13</small></span><span class="bar"><i style="width:48%"></i><u style="width:52%"></u></span></div>
+      <div><span class="l">유효 슈팅</span><span class="v">6<small>7</small></span><span class="bar"><i style="width:46.2%"></i><u style="width:53.8%"></u></span></div>
+      <div><span class="l">코너킥</span><span class="v">5<small>3</small></span><span class="bar"><i style="width:62.5%"></i><u style="width:37.5%"></u></span></div>
+      <div><span class="l">파울</span><span class="v">11<small>11</small></span><span class="bar"><i style="width:50%"></i><u style="width:50%"></u></span></div>
+      <div><span class="l">패스(성공)</span><span class="v">780<small>245</small></span><span class="bar"><i style="width:76.1%"></i><u style="width:23.9%"></u></span></div>
+    </div>
+    <span class="n">성공 패스는 바르사 711개, 레반테 171개다. xG는 바르사 2.63, 레반테 2.44로 거의 같았다(SI, 2026).</span>
+  </div>
+
+  <div class="g12" style="border-top: 1px solid var(--line); padding-top: 12px; font-size: 13px; line-height: 1.6">
+    <div style="grid-column: span 6; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-weight: 700; color: var(--cy)">바르셀로나 4-2-3-1</span>
+      <span>주안 가르시아; 에릭 가르시아, 쿠바르시, 헤라르드 마르틴, 에스파르트; 로드리, 페드리; 야말, 페르민, 고든; 하피냐</span>
+    </div>
+    <div style="grid-column: 8 / span 5; display: flex; flex-direction: column; gap: 4px; color: #C3CADB">
+      <span style="font-weight: 700; color: var(--yl)">레반테 4-4-2</span>
+      <span>라이언; 톨리안, 만디, 델라, 마누 산체스; 브루게, 빅토르 가르시아, 우고 소텔로, 올라사가스티; 레케나, 라트코프</span>
+    </div>
+  </div>
+
+  <div class="jv">
+    <span>자비스 메모</span>
+    <span>공식 기록과 현지 보도를 교차해 재구성했다. 경기 영상은 쓰지 않았다. 보도에 없는 판단은 '자비스 해석'으로 따로 표시했다.</span>
+  </div>
+</div>
+</body>
+</html>
